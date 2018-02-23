@@ -1,5 +1,3 @@
-# Python Reference
-
 ## Podcasts
 - [Talk Python To Me](https://talkpython.fm/)
 - [Python Bytes](https://pythonbytes.fm/)
