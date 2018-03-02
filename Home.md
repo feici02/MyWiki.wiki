@@ -1,6 +1,6 @@
 # MyWiki
 
-- JavaScript Reference
-- [Python Reference](https://github.com/feici02/MyWiki/wiki/Python-Reference)
-- Go Reference
-- Blockchain
+- JavaScript
+- [Python](https://github.com/feici02/MyWiki/wiki/Python-Reference)
+- Go
+- [Blockchain](https://github.com/feici02/MyWiki/wiki/Blockchain)
